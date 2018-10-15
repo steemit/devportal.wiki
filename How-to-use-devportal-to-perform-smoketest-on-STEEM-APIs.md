@@ -6,7 +6,7 @@ The primary use for these tests is to ensure that the `curl` examples are correc
 
 ## Setup
 
-If you want to use your system version, skip to [install steps](#install).
+If you want to use your system version of `ruby`, skip to [install steps](#install).
 
 ### Ubuntu
 
