@@ -8,4 +8,4 @@ Welcome to the devportal wiki!
 | [dp-update-4](https://github.com/steemit/devportal/tree/dp-update-4) | [DevPortal Update 4: Javascript, Contribution Guidelines, Search](https://steemit.com/devportal/@steemitblog/devportal-update-4-javascript-contribution-guidelines-search) |
 | [dp-update-5](https://github.com/steemit/devportal/tree/dp-update-5) | [DevPortal Update 5: Jussi, SteemConnect, Improved Structure, and Recipes](https://steemit.com/devportal/@steemitblog/devportal-update-5-jussi-steemconnect-improved-structure-and-recipes) |
 | [dp-update-6](https://github.com/steemit/devportal/tree/dp-update-6) | [Dev Portal Update: Tutorials, Recipes, and Tweaks, Oh My!](https://steemit.com/devportal/@steemitblog/dev-portal-update-tutorials-recipes-and-tweaks-oh-my) |
-| [dp-update-7](https://github.com/steemit/devportal/tree/dp-update-7) | *pending* |
+| [dp-update-7](https://github.com/steemit/devportal/tree/dp-update-7) | [Steemworks Update: TestNet and DevPortal Improvements](https://steemit.com/devportal/@steemitblog/steemworks-update-testnet-and-devportal-improvements) |
